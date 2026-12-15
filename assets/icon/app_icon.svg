@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Full-bleed warm unbleached paper background -->
+  <rect width="1024" height="1024" fill="#F6F2EA"/>
+
+  <!-- Subtle outer editorial stationery ring in charcoal ink -->
+  <circle cx="512" cy="512" r="306" fill="none" stroke="#1D1B18" stroke-width="11" stroke-opacity="0.75"/>
+
+  <!-- Terracotta ink stamp circle -->
+  <circle cx="512" cy="512" r="254" fill="#B84A27"/>
+
+  <!-- Optically centered crisp warm ivory checkmark -->
+  <path
+    d="M 398 524 L 476 600 L 632 434"
+    fill="none"
+    stroke="#FFFCF7"
+    stroke-width="48"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

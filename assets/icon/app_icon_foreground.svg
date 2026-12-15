@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Transparent foreground sized inside Android Adaptive Icon 66% safe zone -->
+  <circle cx="512" cy="512" r="276" fill="none" stroke="#1D1B18" stroke-width="10" stroke-opacity="0.75"/>
+  <circle cx="512" cy="512" r="230" fill="#B84A27"/>
+  <path
+    d="M 409 523 L 479 592 L 620 442"
+    fill="none"
+    stroke="#FFFCF7"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
